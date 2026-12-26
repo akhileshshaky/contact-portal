@@ -220,6 +220,19 @@ Build and test command:
 - Postman API testing
 - Browser submission testing
 
+
+## 📸 Project Screenshots
+
+### Landing Page
+![Landing Page](docs/Landing-Page-UI.png)
+
+### Contact Portal
+![Contact Portal](docs/Contact-Portal-UI.png)
+
+## 🔄 API Workflow
+![API Workflow](docs/API-Workflow.png)
+
+
 ## Author
 
 **Akhilesh Shakya**
