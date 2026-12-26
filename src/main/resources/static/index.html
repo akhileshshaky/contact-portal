@@ -1,19 +1,20 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Maincrafts Technology - Building modern digital experiences through innovative technology solutions.">
+          content="Maincrafts Technology - Modern digital solutions and contact portal.">
 
-    <title>Maincrafts Technology | Building Digital Excellence</title>
+    <title>Maincrafts | Contact Portal</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
           rel="stylesheet">
 
     <link rel="stylesheet" href="/css/style.css">
@@ -21,92 +22,316 @@
 
 <body>
 
-<header class="header">
+<!-- HEADER -->
+<header class="header" id="home">
+
     <nav class="navbar container">
 
         <a href="#home" class="logo">
             <span class="logo-icon">M</span>
-            <span>MAINCRAFTS<span class="logo-highlight">.</span></span>
+            <span>Maincrafts<span class="logo-dot">.</span></span>
         </a>
 
         <button class="menu-toggle"
                 id="menuToggle"
                 aria-label="Toggle navigation"
                 aria-expanded="false">
+
             <span></span>
             <span></span>
             <span></span>
         </button>
 
         <div class="nav-links" id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#workflow" class="nav-link">Workflow</a>
+
+            <a href="#contact" class="nav-cta">
+                Contact Us <span>↗</span>
+            </a>
+
         </div>
 
     </nav>
 </header>
 
+
 <main>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-glow"></div>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
 
-        <div class="container hero-content">
+        <div class="hero-container container">
 
-            <div class="hero-badge">
-                <span class="status-dot"></span>
-                TECHNOLOGY MEETS INNOVATION
+            <div class="hero-content">
+
+            <span class="hero-badge">
+                <span class="badge-icon">✉</span>
+                MAINCRAFTS CONTACT PORTAL
+            </span>
+
+                <h1>
+                    Let's Get in Touch
+                    <br>
+                    with <span class="gradient-text">Maincrafts.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A simple and reliable way to reach us.
+                    Share your queries, ideas or collaboration requests
+                    and let's create something meaningful together.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#contact" class="btn btn-primary">
+                        <span>✉</span>
+                        Contact Us
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        Learn More
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-features">
+
+                    <div class="hero-feature">
+                        <span class="feature-icon">▣</span>
+                        <span>Modern UI</span>
+                    </div>
+
+                    <div class="feature-divider"></div>
+
+                    <div class="hero-feature">
+                        <span class="feature-icon">▯</span>
+                        <span>Responsive</span>
+                    </div>
+
+                    <div class="feature-divider"></div>
+
+                    <div class="hero-feature">
+                        <span class="feature-icon">✓</span>
+                        <span>Validated</span>
+                    </div>
+
+                </div>
+
             </div>
 
-            <h1>
-                Building the
-                <span class="gradient-text">Digital Future.</span>
-            </h1>
 
-            <p class="hero-description">
-                We transform ideas into meaningful digital experiences
-                through modern technology, creative thinking and
-                innovative software solutions.
-            </p>
+            <!-- HERO ILLUSTRATION -->
 
-            <div class="hero-actions">
-                <a href="#contact" class="btn btn-primary">
-                    Start a Conversation <span>↗</span>
-                </a>
+            <div class="hero-visual">
 
-                <a href="#services" class="btn btn-secondary">
-                    Explore Services
-                </a>
-            </div>
+                <div class="visual-glow"></div>
 
-            <div class="hero-bottom">
-                <span>INNOVATION</span>
-                <span class="hero-line"></span>
-                <span>TECHNOLOGY</span>
-                <span class="hero-line"></span>
-                <span>GROWTH</span>
+                <div class="floating-icon floating-user">♙</div>
+                <div class="floating-icon floating-chat">●●●</div>
+                <div class="floating-icon floating-send">➤</div>
+
+                <div class="envelope-scene">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="envelope-paper">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                </div>
+
+                <div class="visual-orbit"></div>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- About Section -->
-    <section class="section about-section" id="about">
-        <div class="container about-grid">
 
-            <div class="section-heading">
-                <span class="eyebrow">01 — ABOUT US</span>
+    <!-- CONTACT SECTION -->
+    <section class="contact-section section" id="contact">
+
+        <div class="contact-container container">
+
+            <div class="contact-intro">
+
+            <span class="section-label">
+                <span></span>
+                GET IN TOUCH
+            </span>
 
                 <h2>
-                    Technology that
-                    <span class="gradient-text">moves ideas forward.</span>
+                    Maincrafts
+                    <span class="gradient-text">Contact Portal.</span>
                 </h2>
+
+                <div class="intro-line"></div>
+
+                <p>
+                    Have a question or a project in mind?
+                    Send us a message and let's start a conversation.
+                </p>
+
+                <div class="contact-highlights">
+
+                    <div class="highlight-icon">✉</div>
+
+                    <div>
+                        <h3>Let's Connect</h3>
+                        <p>We would love to hear from you.</p>
+                    </div>
+
+                </div>
+
+                <div class="contact-highlights">
+
+                    <div class="highlight-icon">✓</div>
+
+                    <div>
+                        <h3>Reliable Communication</h3>
+                        <p>Your message is processed by our backend.</p>
+                    </div>
+
+                </div>
+
             </div>
 
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form-wrapper">
+
+                <div class="form-heading">
+
+                    <h2>Contact Us</h2>
+
+                    <div class="form-heading-line"></div>
+
+                    <p>
+                        Have a question or a project in mind?
+                        Send us a message!
+                    </p>
+
+                </div>
+
+                <form class="contact-form"
+                      id="contactForm"
+                      novalidate>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="name">Your Name</label>
+
+                            <div class="input-wrapper">
+
+                                <span class="input-icon">♙</span>
+
+                                <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        placeholder="Enter your full name"
+                                        maxlength="100"
+                                        required>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <div class="input-wrapper">
+
+                                <span class="input-icon">✉</span>
+
+                                <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        placeholder="you@example.com"
+                                        maxlength="254"
+                                        required>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">Your Message</label>
+
+                        <div class="input-wrapper textarea-wrapper">
+
+                            <span class="input-icon">▤</span>
+
+                            <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="Tell us about your idea..."
+                                    maxlength="2000"
+                                    required></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <button type="submit" class="submit-btn">
+
+                        <span>Send Message</span>
+                        <span class="submit-arrow">↗</span>
+
+                    </button>
+
+                    <p class="form-status"
+                       id="formStatus"
+                       role="status"
+                       aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section section" id="about">
+
+        <div class="container about-container">
+
             <div class="about-content">
+
+            <span class="section-label">
+                <span></span>
+                ABOUT MAINCRAFTS
+            </span>
+
+                <h2>
+                    Building Reliable
+                    <span class="gradient-text">Digital Solutions.</span>
+                </h2>
+
                 <p>
                     At Maincrafts Technology, we believe technology
                     should solve real problems and create meaningful
@@ -122,183 +347,162 @@
                 <a href="#contact" class="text-link">
                     Get in touch <span>↗</span>
                 </a>
+
+            </div>
+
+
+            <div class="about-visual">
+
+                <div class="about-visual-card">
+
+                    <div class="about-symbol">M</div>
+
+                    <h3>Maincrafts</h3>
+
+                    <p>Technology meets innovation.</p>
+
+                    <div class="about-decoration"></div>
+
+                </div>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- Services Section -->
-    <section class="section services-section" id="services">
+
+    <!-- BACKEND WORKFLOW SECTION -->
+    <section class="workflow-section section" id="workflow">
+
         <div class="container">
 
-            <div class="section-heading services-heading">
-                <span class="eyebrow">02 — WHAT WE DO</span>
+            <div class="services-heading">
+
+            <span class="section-label">
+                <span></span>
+                HOW IT WORKS
+            </span>
 
                 <h2>
-                    Solutions built for
-                    <span class="gradient-text">what's next.</span>
+                    Backend <span class="gradient-text">API Workflow.</span>
                 </h2>
 
                 <p>
-                    Technology-driven solutions designed to turn
-                    complex challenges into opportunities.
-                </p>
-            </div>
-
-            <div class="services-grid">
-
-                <article class="service-card">
-                    <div class="service-icon">&lt;/&gt;</div>
-                    <span class="service-number">01</span>
-
-                    <h3>Web Development</h3>
-
-                    <p>
-                        Modern, responsive and user-focused websites
-                        built for performance and accessibility.
-                    </p>
-
-                    <a href="#contact" class="service-link">
-                        Discuss your project ↗
-                    </a>
-                </article>
-
-                <article class="service-card featured-card">
-                    <div class="service-icon">{ }</div>
-                    <span class="service-number">02</span>
-
-                    <h3>Java Development</h3>
-
-                    <p>
-                        Reliable backend applications and scalable
-                        software solutions powered by Java.
-                    </p>
-
-                    <a href="#contact" class="service-link">
-                        Discuss your project ↗
-                    </a>
-                </article>
-
-                <article class="service-card">
-                    <div class="service-icon">⌘</div>
-                    <span class="service-number">03</span>
-
-                    <h3>Backend Solutions</h3>
-
-                    <p>
-                        Structured APIs and server-side systems
-                        designed for dependable application workflows.
-                    </p>
-
-                    <a href="#contact" class="service-link">
-                        Discuss your project ↗
-                    </a>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
-        <div class="container contact-grid">
-
-            <div class="contact-info">
-                <span class="eyebrow">03 — GET IN TOUCH</span>
-
-                <h2>
-                    Have an idea?
-                    <span class="gradient-text">Let's talk.</span>
-                </h2>
-
-                <p>
-                    Have a question or a project in mind?
-                    Send us a message and let's start a conversation.
+                    A simple overview of how the contact portal
+                    processes submitted messages.
                 </p>
 
-                <div class="contact-note">
-                    <span class="contact-note-icon">✉</span>
-                    <div>
-                        <strong>Let's connect</strong>
-                        <span>We would love to hear from you.</span>
-                    </div>
-                </div>
             </div>
 
-            <div class="contact-form-wrapper">
 
-                <form id="contactForm" class="contact-form">
+            <div class="workflow-grid">
 
-                    <div class="form-group">
-                        <label for="name">Your Name</label>
+                <article class="workflow-card">
 
-                        <input type="text"
-                               id="name"
-                               name="name"
-                               placeholder="Enter your full name"
-                               minlength="2"
-                               maxlength="100"
-                               required>
-                    </div>
+                    <div class="workflow-icon">▤</div>
 
-                    <div class="form-group">
-                        <label for="email">Email Address</label>
+                    <span>01</span>
 
-                        <input type="email"
-                               id="email"
-                               name="email"
-                               placeholder="you@example.com"
-                               maxlength="150"
-                               required>
-                    </div>
+                    <h3>Contact Form</h3>
 
-                    <div class="form-group">
-                        <label for="message">Your Message</label>
+                    <p>
+                        User enters name, email and message.
+                    </p>
 
-                        <textarea id="message"
-                                  name="message"
-                                  placeholder="Tell us about your idea..."
-                                  minlength="10"
-                                  maxlength="2000"
-                                  rows="5"
-                                  required></textarea>
-                    </div>
+                </article>
 
-                    <button type="submit" class="btn btn-primary submit-btn">
-                        Send Message <span>↗</span>
-                    </button>
 
-                    <p id="formStatus"
-                       class="form-status"
-                       role="status"
-                       aria-live="polite"></p>
+                <article class="workflow-card">
 
-                </form>
+                    <div class="workflow-icon">▣</div>
+
+                    <span>02</span>
+
+                    <h3>REST API</h3>
+
+                    <p>
+                        POST request is sent to /api/contact.
+                    </p>
+
+                </article>
+
+
+                <article class="workflow-card">
+
+                    <div class="workflow-icon">✓</div>
+
+                    <span>03</span>
+
+                    <h3>Validation</h3>
+
+                    <p>
+                        Server checks required fields and email format.
+                    </p>
+
+                </article>
+
+
+                <article class="workflow-card">
+
+                    <div class="workflow-icon">⌘</div>
+
+                    <span>04</span>
+
+                    <h3>Processing</h3>
+
+                    <p>
+                        Valid contact details are printed in the console.
+                    </p>
+
+                </article>
 
             </div>
+
+
+            <div class="workflow-success">
+
+                <span class="success-icon">✓</span>
+
+                <span>
+                Your message has been submitted successfully!
+            </span>
+
+            </div>
+
         </div>
+
     </section>
 
 </main>
 
-<!-- Footer -->
+
+<!-- FOOTER -->
 <footer class="footer">
+
     <div class="container footer-content">
 
-        <a href="#home" class="logo">
+        <a href="#home" class="logo footer-logo">
+
             <span class="logo-icon">M</span>
-            <span>MAINCRAFTS<span class="logo-highlight">.</span></span>
+
+            <span>Maincrafts<span class="logo-dot">.</span></span>
+
         </a>
 
         <p>
-            © <span id="currentYear"></span> Maincrafts Technology.
-            All rights reserved.
+            © <span id="currentYear"></span>
+            Maincrafts Technology. All rights reserved.
         </p>
 
-        <a href="#home" class="back-to-top">Back to top ↑</a>
+        <a href="#home" class="back-to-top">
+            Back to top ↑
+        </a>
 
     </div>
+
 </footer>
+
 
 <script src="/js/script.js"></script>
 
